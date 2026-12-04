@@ -41,7 +41,7 @@ integration options, and the exposure/hardening guidance.
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | home-operations | <contact@home-operations.com> |  |
 
